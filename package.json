@@ -28,6 +28,6 @@
     "vite": "8.0.16"
   },
   "dependencies": {
-    "@salla.sa/ecommerce-events-base": "~1.1"
+    "@salla.sa/ecommerce-events-base": "~1.2"
   }
 }

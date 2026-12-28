@@ -23,9 +23,9 @@
     "node": "^20.19.0 || >=22.12.0"
   },
   "devDependencies": {
-    "@types/node": "25.9.1",
+    "@types/node": "25.9.13",
     "typescript": "6.0.3",
-    "vite": "8.0.16"
+    "vite": "8.4.6"
   },
   "dependencies": {
     "@salla.sa/ecommerce-events-base": "~1.1"

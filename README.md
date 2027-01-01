@@ -169,8 +169,8 @@ The package uses TypeScript for type safety and includes:
 
 ### Prerequisites
 
-- Node.js (version 16 or higher)
-- pnpm (recommended) or npm
+- Node.js `^20.19.0 || >=22.12.0` (per `package.json` `engines`)
+- npm (the repo ships a `package-lock.json`)
 
 ### Installation
 
@@ -184,7 +184,7 @@ cd store-events-tracker-starter-kit
 2. Install dependencies:
 
 ```bash
-pnpm install
+npm install
 ```
 
 ### Development Commands
@@ -192,7 +192,7 @@ pnpm install
 - **Start development server**:
 
 ```bash
-pnpm dev
+npm dev
 ```
 
 This starts the Vite development server with hot reload
@@ -200,7 +200,7 @@ This starts the Vite development server with hot reload
 - **Build for production**:
 
 ```bash
-pnpm build
+npm build
 ```
 
 Compiles TypeScript and bundles the project
@@ -208,7 +208,7 @@ Compiles TypeScript and bundles the project
 - **Preview production build**:
 
 ```bash
-pnpm preview
+npm preview
 ```
 
 Serves the production build locally for testing
@@ -216,7 +216,7 @@ Serves the production build locally for testing
 - **Type checking**:
 
 ```bash
-pnpm type-check
+npm type-check
 ```
 
 Runs TypeScript compiler to check for type errors
@@ -226,7 +226,7 @@ Runs TypeScript compiler to check for type errors
 1. Start the development server:
 
 ```bash
-pnpm dev
+npm dev
 ```
 
 2. Open [`example.html`](example.html) in your browser or visit the local server URL
@@ -294,7 +294,7 @@ Once you've customized your event listeners and tested your tracker locally, you
 1. Build your tracker for production:
 
 ```bash
-pnpm build
+npm build
 ```
 
 This creates a `dist/tracker.js` file containing your compiled tracker
